@@ -1,0 +1,38 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Backup and temporary files
+*~
+#*#
+.DS_Store
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Visual Studio
+*.vcxproj*
+*.sln
+*.user
+*.suo
+ipch/
+Debug/
+Release/
+x64/
+
+# VS Code
+.vscode/
+
+# OneDrive cache/temp
+~$*
+
+# Misc
+tags
+__pycache__/
